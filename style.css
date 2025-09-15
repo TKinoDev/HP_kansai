@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+p {
+  color: rgb(85, 85, 85);
+}
+
+ul,
+ol {
+  list-style: none; /* 点を消す */
+  padding-left: 0; /* 左側の余白を消す */
+}
+
+li {
+  margin: 0.5rem 0; /* 各リストアイテムの上下に余白を追加 */
+  list-style: none;
+}
+
+nav,
+.nav-links,
+.nav-links2 {
+  display: flex;
+  background-color: rgb(30, 144, 255);
+}
+
+nav {
+  justify-content: space-around;
+  align-items: center;
+  height: 17vh;
+  background-color: rgb(30, 144, 255);
+}
+
+.nav-links {
+  gap: 2rem;
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+.nav-links2 {
+  gap: 2rem;
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+  text-decoration-color: black;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: gray;
+}
+
+.home-link {
+  text-decoration: underline;
+  color: black;
+}
+
+.home-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color: rgb(181, 181, 181);
+}
+
+.article-item a {
+  text-decoration: none; /* リンクの下線を消す */
+  color: inherit; /* 親要素から文字色を継承する */
+  display: flex;
+  flex-direction: column; /* <a>タグの中の要素を縦に並べる */
+}
+
+.nav-links a:hover {
+  color: gray;
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color: rgb(181, 181, 181);
+}
+
+.logo {
+  font-size: 2rem;
+  color: white;
+}
+
+.logo:hover {
+  cursor: default;
+}
+
+.slideshow {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  min-height: fit-content;
+  height: 300px;
+}
+
+.img-frame {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: relative;
+  min-width: 100%;
+  transition: opacity 0.5s ease-in-out;
+  height: 100%;
+}
+
+.slide-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3rem;
+}
+
+.main-article {
+  display: flex;
+  margin: 1rem 4rem;
+  justify-content: space-evenly;
+  gap: 30px;
+}
+
+.article {
+  width: 80%;
+}
+
+.article-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  justify-content: flex-start;
+}
+
+.popular-articles {
+  width: 20%;
+}
+
+.popular-articles a {
+  text-decoration: none; /* リンクの下線を消す */
+  color: inherit; /* 親要素から文字色を継承する */
+  font-size: 0.5rem;
+  color: black;
+}
+
+.article-latest {
+  font-size: 1.5rem;
+}
+
+.article-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.article-item {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+h6 {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.rating {
+  font-size: 0.8rem;
+  color: gold;
+}
+
+.article-ranking {
+  display: flex;
+}
+
+.rank {
+  width: 10%;
+  font-size: 1.5rem;
+}
+
+.article-name {
+  width: 90%;
+  font-size: 1.5rem;
+  word-break: keep-all;
+}
+
+.rank-number {
+  font-weight: bold;
+  color: #4889c9;
+}
+
+.main-image {
+  text-align: center;
+  margin: 10px 0px;
+  width: 120%;
+  height: 40%;
+}
+
+.kiyomizu-main {
+  overflow: hidden;
+}
+
+.kiyomizu-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  font-size: 4rem;
+}
+
+.kiyomizu-subtitle {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.kiyomizu-subtitle2 {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.content {
+  width: 100%;
+}
+
+.description {
+  padding: 1rem;
+  margin: 1rem 10rem;
+}
+
+.description-title {
+  font-size: 2rem;
+  color: purple;
+  text-align: center;
+}
+
+.info-content {
+  display: flex;
+  justify-content: space-around;
+  margin: 0rem 10rem;
+  gap: 20px;
+}
+
+.info-detail {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+  width: 50%;
+  border-radius: 10px;
+}
+
+.access-info {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+  padding: 1rem;
+  border-radius: 5px;
+  width: 50%;
+}
+
+.story {
+  margin: 1rem 10rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+  text-align: center;
+  font-size: 2rem;
+  text-decoration: underline;
+}
+
+.spot-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  justify-content: flex-start;
+  margin: 0px 160px;
+}
+
+.spot-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.access-content {
+  display: flex;
+  justify-content: space-around;
+  margin: 0rem 10rem;
+  gap: 20px;
+}
+
+.access-info {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+  padding: 1rem;
+  border-radius: 5px;
+  width: 50%;
+}
+
+.info-subtitle {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.access-content {
+  display: flex;
+  justify-content: space-around;
+  margin: 0rem 10rem;
+  gap: 20px;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: gray;
+  padding: 5rem 5rem;
+  gap: 20px;
+  position: relative;
+  align-items: center;
+}
+
+.website-category {
+  width: 50%;
+  text-align: left; /* テキストを右寄せにする */
+}
+
+.breadcrumb {
+  margin: 0px 0px 0px 10px;
+}
+
+footer {
+  margin: 10rem 0rem 0rem 0rem;
+}
+
+footer a {
+  color: black;
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">関西観光ガイド</div>
+      <!-- <ul class="nav-links">
+        <li><a href="#search">Search</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#map">Map</a></li>
+        <li><a href="#about">About</a></li>
+      </ul> -->
+      <div class="search-container">
+        <input
+          type="text"
+          name="q"
+          id="search-input"
+          placeholder="キーワードを入力"
+        />
+        <button id="search-button">検索</button>
+      </div>
+      </div>
+    </nav>
+    <div class="slideshow">
+      <div class="img-frame">
+        <div class="slide img-01">
+          <img src="./assets/image1.jpg" width="100%" />
+          <p class="slide-caption">関西の魅力を発見しよう!</p>
+        </div>
+        <div class="slide img-02">
+          <img src="./assets/image2.jpg" width="100%" />
+          <p class="slide-caption">関西の魅力を発見しよう!</p>
+        </div>
+        <div class="slide img-03">
+          <img src="./assets/image3.jpg" width="100%" />
+          <p class="slide-caption">関西の魅力を発見しよう!</p>
+        </div>
+      </div>
+    </div>
+    <!-- <nav class="navbar">
+      <ul class="nav-links2">
+        <li><a href="#temple">神社仏閣</a></li>
+        <li><a href="#castle">城、歴史</a></li>
+        <li><a href="#nature">自然</a></li>
+        <li><a href="#gourmet">グルメ</a></li>
+        <li><a href="#shopping">ショッピング</a></li>
+      </ul>
+    </nav> -->
+    <div class="main-article">
+      <div class="article">
+        <h1 class="article-latest" id="latest-articles">新着記事</h1>
+        <div class="search-results"></div>
+        <ul class="article-list" id="article-list">
+          <!-- <li class="article-item">
+            <a href="../articles/togetukyo.html">
+              <img
+                src="../assets/togetukyo-sub1.jpg"
+                alt="渡月橋"
+                class="article-image"
+              />
+              <h6>月が渡る橋</h6>
+              <p>
+                渡月橋は、京都市右京区嵐山にある桂川（大堰川）に架かる橋で、嵐山観光の中心的なシンボルです。承和年間...
+              </p>
+              <p><span class="rating">★★★★★</span> 5.0</p>
+            </a>
+          </li> -->
+        </ul>
+      </div>
+      <div class="popular-articles">
+        <h1 class="article-latest">人気記事ランキング</h1>
+        <ul>
+          <li class="article-ranking">
+            <div class="rank">
+              <h6 class="rank-number">1</h6>
+            </div>
+            <a href="../articles/heijo-palace.html">
+              <div class="article-name">
+                <h6>古代の都の跡</h6>
+              </div>
+            </a>
+          </li>
+          <li class="article-ranking">
+            <div class="rank">
+              <h6 class="rank-number">2</h6>
+            </div>
+            <a href="../articles/amanohasidate.html">
+              <div class="article-name">
+                <h6>空に架かる橋</h6>
+              </div>
+            </a>
+          </li>
+          <li class="article-ranking">
+            <div class="rank">
+              <h6 class="rank-number">3</h6>
+            </div>
+            <a href="../articles/osaka-castle.html">
+              <div class="article-name">
+                <h6>天下人の夢の城</h6>
+              </div>
+            </a>
+          </li>
+          <li class="article-ranking">
+            <div class="rank">
+              <h6 class="rank-number">4</h6>
+            </div>
+            <a href="../articles/hououdo.html">
+              <div class="article-name">
+                <h6>極楽浄土を現実に</h6>
+              </div>
+            </a>
+          </li>
+          <li class="article-ranking">
+            <div class="rank">
+              <h6 class="rank-number">5</h6>
+            </div>
+            <a href="../articles/togetukyo.html">
+              <div class="article-name">
+                <h6>嵐山の美しい橋</h6>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section-about">
+        <div class="footer-left">
+          <h6>About Us</h6>
+          <p>
+            We are a company dedicated to providing the best services to our
+            customers.
+          </p>
+        </div>
+      </div>
+      <!-- <div class="website-category">
+        <div class="footer-right">
+          <h6 class="category-title">Website Categories</h6>
+          <ul>
+            <li><a href="#temple">神社仏閣</a></li>
+            <li><a href="#castle">城、歴史</a></li>
+            <li><a href="#nature">自然</a></li>
+            <li><a href="#gourmet">グルメ</a></li>
+            <li><a href="#shopping">ショッピング</a></li>
+          </ul>
+        </div>
+      </div> -->
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</html>
